@@ -1,6 +1,9 @@
 name: Acceptance tests
 
-on: [pull_request]
+on:
+  push:
+    branches:
+      - multisite
 
 env:
   CONTAINER: wordpress
